@@ -1,16 +1,8 @@
-## How to use SPMM
+## Quickstart
 
-### Generating an `spmfile`
+I have:
 
-```
-SPMM init
-```
-
-### Adding dependencies to an `spmfile`
-
-// TODO
-
-### Installing packages with an `spmfile`
-
-
-// TODO
+- an existing project that already utilizes Swift Package Manager: 
+    (existing project quickstart)[ExistingProjectQuickstart]
+- a new project or a project that has no Swift Package Manager dependencies yet.
+    (new project quickstart)[NewProjectQuickstart]
