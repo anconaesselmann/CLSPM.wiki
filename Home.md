@@ -13,9 +13,9 @@ As of this writing there is no way to manage [SPM](https://www.swift.org/documen
 
 When toggling between remote and local packages:
 
-- Xcode can leave orphaned references to packages. (View [toggle package sources](TogglePackageSources))
+- Xcode can leave orphaned references to packages. (View [toggle package sources](Toggle-Package-Sources))
 
-- Xcode introduces noise in `project.pbxproj` git-diffs by creating new IDs for the same package and by rearranging references of build-files and dependencies. (View [Consistent Target and Dependency IDs](ConsistentIds))
+- Xcode introduces noise in `project.pbxproj` git-diffs by creating new IDs for the same package and by rearranging references of build-files and dependencies. (View [Consistent Target and Dependency IDs](Consistent-Ids))
 
 </details>
 
