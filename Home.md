@@ -8,9 +8,13 @@ SPMM is a command-line application for managing [Swift Package Manager](https://
 
 As of this writing there is no way to manage [SPM](https://www.swift.org/documentation/package-manager/) packages for Xcode projects through a command line interface. [SPMM](https://github.com/anconaesselmann/SPMM) grew out of my desire to be able to quickly toggle between local and remote packages, my need to quickly spin up projects without having to manually add multiple packages, and a frustration with the tedium of working with Xcode projects that build multiple targets. I also tried to adress some of the bugs and unpleasantries that switching between local and remote packages introduces to Xcode projects.
 
-When togeling between remote and local packages:
+<details>
+	<summary>View other frustrations.</summary>
+When toggeling between remote and local packages:
 - Xcode can leave orphaned references to packages
 - Xcode introduces noise to `project.pbxproj` git diffs by creating new IDs for the same package and by rearranging references to build files and dependencies.
+</details>
+
 
 ## Quickstart
 
