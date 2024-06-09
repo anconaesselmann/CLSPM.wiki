@@ -26,9 +26,9 @@ I have:
 
 - an existing project that already utilizes Swift Package Manager: 
 
-     View the [existing project quickstart](ExistingProjectQuickstart)
+     View the [existing project quickstart](Existing-Project-Quick‐Start)
 
 - a new project or a project that has no Swift Package Manager dependencies yet:
 
-    View the [new project quickstart](NewProjectQuickstart)
+    View the [new project quickstart](New-Project-Quick‐Start)
 
