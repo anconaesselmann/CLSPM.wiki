@@ -10,6 +10,7 @@ As of this writing there is no way to manage [SPM](https://www.swift.org/documen
 
 <details>
 	<summary>View other frustrations.</summary>
+
 When toggeling between remote and local packages:
 
 - Xcode can leave orphaned references to packages
