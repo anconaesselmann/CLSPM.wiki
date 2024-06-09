@@ -7,9 +7,9 @@
 #### One target INIT-JSPM-T1 
 - [x] INIT_JSON_T1_D0:
 	##### Setup:
-	- ~/.swiftpmm
+	- ~/.swiftclpm
 		- not relevant
-	- MyApp/.swiftpmm
+	- MyApp/.swiftclpm
 		- not relevant
 	- Project directory
 		- not relevant
@@ -21,9 +21,9 @@
 	init
 	```
 	##### Outcome:
-	- ~/.swiftpmm
+	- ~/.swiftclpm
 		- not relevant
-	- MyApp/.swiftpmm
+	- MyApp/.swiftclpm
 		- not relevant
 	- Project directory
 		- A JSON spmfile is generated:
@@ -34,7 +34,7 @@
 
 - [x] INIT_JSON_OPT_T1_R1/R2: 
 	##### Setup:
-	- ~/.swiftpmm
+	- ~/.swiftclpm
 		<details>
 			<summary>`dependencies` file</summary>
 		
@@ -57,7 +57,7 @@
 		
 		</details>
 
-	- MyApp/.swiftpmm
+	- MyApp/.swiftclpm
 		- not relevant
 	- Project directory
 		- not relevant
@@ -73,9 +73,9 @@
 	init -d LoadableView, -d MyAppUITests
 	```
 	##### Outcome:
-	- ~/.swiftpmm
+	- ~/.swiftclpm
 		- not relevant
-	- MyApp/.swiftpmm
+	- MyApp/.swiftclpm
 		- not relevant
 	- Project directory
 		<details>
