@@ -6,7 +6,7 @@ SPMM is a command-line application for managing [Swift Package Manager](https://
 
 ## Why does SPMM exist?
 
-As of this writing there is no way to manage [SPM](https://www.swift.org/documentation/package-manager/) packages for Xcode projects through a command line interface. [SPMM](https://github.com/anconaesselmann/SPMM) grew out of a desire to be able to quickly toggle between local and remote packages, a need to quickly spin up projects without having to manually add multiple packages, and a frustration with the tedium of working with Xcode projects that build multiple targets that include different SPM packages.
+As of this writing there is no way to manage [SPM](https://www.swift.org/documentation/package-manager/) packages for Xcode projects through a command line interface. [SPMM](https://github.com/anconaesselmann/SPMM) grew out of a desire to be able to quickly [toggle](Toggle-Package-Sources) between local and remote packages, a need to quickly [spin up projects](Cross-Package-Dependency-Management) without having to manually add multiple packages, and a frustration with the tedium of working with Xcode projects that build [multiple targets](Multiple-Targets) that include different SPM packages.
 
 <details>
 	<summary>Expand for additional frustrations</summary>
