@@ -27,7 +27,7 @@ I have:
 
      View the [existing project quickstart](ExistingProjectQuickstart)
 
-- a new project or a project that has no Swift Package Manager dependencies yet.
+- a new project or a project that has no Swift Package Manager dependencies yet:
 
     View the [new project quickstart](NewProjectQuickstart)
 
