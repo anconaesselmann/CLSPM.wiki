@@ -9,7 +9,7 @@ The `init` command generates an [spmfile](spmfile) inside the project directory.
 
 TODO: add explanation
 
-## `--csv`
+### `--csv`
 
 TODO: add explanation
 
