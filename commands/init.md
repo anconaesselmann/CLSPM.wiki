@@ -4,11 +4,13 @@ The `init` command generates an [spmfile](spmfile) inside the project directory.
 
 
 ## Options explained
+---
 
-### `dependency`
+### `--dependency`
 
 TODO: add explanation
 
+---
 ### `--spm-file`
 
 The path for the `spmfile` to be generated can be passed is. Instead of generating the file at the project's root it will be generated at the given location. `spmfile`s that are located outside of the project's root directory can be used with the `install` command by providing the same `--spm-file` option.
