@@ -9,9 +9,13 @@ The `init` command generates an [spmfile](spmfile) inside the project directory.
 
 TODO: add explanation
 
+<br>
+
 ### `--csv`
 
 TODO: add explanation
+
+<br>
 
 ### `--spm-file`
 
@@ -21,14 +25,19 @@ Why might you want to use this feature:
 - Keeping the spmfile out of the repository
 - Generating alternative spmfiles to quickly switch many dependencies to alternative ones (e.g for switching multiple inter-dependent dependencies to use local implementations or to test out updated versions of dependencies)
 
+<br>
+
 ### `--test-targets`
 
 By default `init` will generate an `spmfile` without test targets. Passing in `--test-targets` will create target entries for all test targets.
+
+<br>
 
 ### `--force`
 
 `init` will not run if an `spmfile` is already present. To replace an existing `spmfile` and force the running of `init` pass in `--force`. To simply add dependencies call [add](add) instead.
 
+<br>
 ### `--global-dependencies`
 
 TODO: add explanation
