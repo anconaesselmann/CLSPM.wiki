@@ -6,6 +6,9 @@
 
 #### One target INIT-JSPM-T1 
 - [x] INIT_JSON_T1_D0:
+	##### Description:
+	`init` is run on a new project without any SPM packages.
+
 	##### Setup:
 	- ~/.swiftclpm
 		- not relevant
