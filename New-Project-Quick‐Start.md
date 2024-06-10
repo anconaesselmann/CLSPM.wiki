@@ -10,7 +10,7 @@ In the project root directory call
 clspm init --csv
 ```
 
-this will create an empty file in which you can list your SPM packages.
+this will create an empty file named `spmfile` in your project root directory. Here you can list your SPM packages.
 
 The `spmfile` for a project that will use [Google Analytics](https://firebase.google.com/docs/analytics) and [Firebase Crashlytics](https://firebase.google.com/docs/crashlytics) for example would look like this:
 
