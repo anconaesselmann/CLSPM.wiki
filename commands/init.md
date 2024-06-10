@@ -7,7 +7,15 @@ The `init` command generates an [spmfile](spmfile) inside the project directory.
 
 ### `--dependency`
 
-TODO: add explanation
+Once a package has been resolved (providing resolving during `install`, using [dependency-cache](dependency-cache), manually adding to the `dependencies` file) the name of the dependency can be passed into `init`.
+
+Example:
+
+```
+init -d FirebaseAnalytics FirebaseCrashlytics
+```
+
+will create an `spmfile` with both dependencies if they have been resolved previously.
 
 <br>
 
