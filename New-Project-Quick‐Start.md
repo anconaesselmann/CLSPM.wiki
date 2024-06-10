@@ -32,4 +32,4 @@ Since you have not used either dependency with `clspm` in the past you will be p
 
 ## Where to go from here?
 
-- [Toggle local and remote](Toggle-Package-Sources) implementation of a package
+- If you create your own SPM packages you might want to learn how to quickly [Toggle local and remote](Toggle-Package-Sources) implementation of a package
