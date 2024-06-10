@@ -20,9 +20,25 @@
 	```
 	##### Outcome:
 	- Project directory
-		- A JSON spmfile is generated:
-			- One target named "MyApp"
-			- Empty dependency section
+		<details>
+			<summary>spmfile (JSON) with one target and no dependencies is generated</summary>
+		
+			{
+			  "dependencies" : [
+
+			  ],
+			  "targets" : [
+			    {
+			      "dependencies" : [
+
+			      ],
+			      "id" : "9D6FC795-45A9-457C-919F-D8CE20A9DFDA",
+			      "name" : "MyApp"
+			    }
+			  ]
+			}
+		
+		</details>
 
 - [x] INIT_JSON_OPT_T1_R1/R2: 
 	##### Setup:
@@ -63,7 +79,7 @@
 	##### Outcome:
 	- Project directory
 		<details>
-			<summary>`spmfile` (JSON)</summary>
+			<summary>spmfile (JSON) with one target and two dependencies is generated</summary>
 		
 			{
 			  "dependencies" : [
