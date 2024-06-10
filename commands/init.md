@@ -21,7 +21,7 @@ will create an `spmfile` with both dependencies if they have been resolved previ
 
 ### `--csv`
 
-TODO: add explanation
+By default `init` will create a JSON `spmfile`. By passing the `--csv` flag a comma-separated list can be used instead.
 
 <br>
 
