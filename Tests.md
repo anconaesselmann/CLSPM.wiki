@@ -3,9 +3,8 @@
 ## init command
 
 ### JSON spmfile
-
-#### One target INIT-JSPM-T1 
-- [x] INIT_JSON_T1_D0:
+---
+#### INIT_JSON_T1_D0:
 	##### Description:
 	`init` is run on a new project without any SPM packages.
 
@@ -40,7 +39,11 @@
 		
 		</details>
 
-- [x] INIT_JSON_OPT_T1_R1/R2: 
+---
+#### INIT_JSON_OPT_T1_R1/R2: 
+	##### Description:
+	`init` is run on a new project without any SPM packages. Two dependencies have been cashed previously.
+
 	##### Setup:
 	- ~/.swiftclpm
 		<details>
@@ -110,10 +113,12 @@
 		
 		</details>
 
+---
+#### INIT_JSONC_T1_D0:
 
 
 		dependencies resolved from dependencies file, dependencies stored in JSON spmfile	
-		- [x] INIT_JSONC_T1_D0
+		- [x] 
 		- [x]   	/L1/L2/L1R1
 		- [x] INIT_JSONC_OPT_T1_R1/R2 dependencies not stored in spmfile INIT-JSPM-T1-DEP-G0/1/2    INIT_JSONC_OPT_T1_R1/R2/L1/L2/L1R1
 	- [x] 1, 2 remote dependencies from xproj file 							INIT_JSON_PRJ_T1_R1/R2/L1/L2/L1R1
