@@ -29,3 +29,7 @@ clspm install
 ```
 
 Since you have not used either dependency with `clspm` in the past you will be prompted to resolve both packages. (If you are following along with the example, the url for both google packages is `https://github.com/firebase/firebase-ios-sdk.git`)
+
+## Where to go from here?
+
+- [Toggle local and remote](Toggle-Package-Sources) implementation of a package
