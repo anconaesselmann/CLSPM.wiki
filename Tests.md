@@ -11,11 +11,6 @@
 
 	##### Setup:
 	- ~/.swiftclpm
-		- not relevant
-	- MyApp/.swiftclpm
-		- not relevant
-	- Project directory
-		- not relevant
 	- Project:
 		- Targets: "MyApp", "MyAppTests", "MyAppUITests". 
 		- Package Dependencies: none
@@ -24,16 +19,10 @@
 	init
 	```
 	##### Outcome:
-	- ~/.swiftclpm
-		- not relevant
-	- MyApp/.swiftclpm
-		- not relevant
 	- Project directory
 		- A JSON spmfile is generated:
 			- One target named "MyApp"
 			- Empty dependency section
-	- Project:
-		- no change
 
 - [x] INIT_JSON_OPT_T1_R1/R2: 
 	##### Setup:
@@ -60,10 +49,6 @@
 		
 		</details>
 
-	- MyApp/.swiftclpm
-		- not relevant
-	- Project directory
-		- not relevant
 	- Project:
 		- Targets: "MyApp", "MyAppTests", "MyAppUITests". 
 		- Package Dependencies: none
@@ -76,10 +61,6 @@
 	init -d LoadableView, -d MyAppUITests
 	```
 	##### Outcome:
-	- ~/.swiftclpm
-		- not relevant
-	- MyApp/.swiftclpm
-		- not relevant
 	- Project directory
 		<details>
 			<summary>`spmfile` (JSON)</summary>
@@ -112,8 +93,6 @@
 			}
 		
 		</details>
-	- Project:
-		- no change
 
 
 
