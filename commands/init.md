@@ -16,3 +16,7 @@ Why might you want to use this feature:
 ### `--test-targets`
 
 By default `init` will generate an `spmfile` without test targets. Passing in `--test-targets` will create target entries for all test targets.
+
+### `--force`
+
+`init` will not run if an `spmfile` is already present. To replace an existing `spmfile` and force the running of `init` pass in `--force`. To simply add dependencies call (add)[add] instead.
