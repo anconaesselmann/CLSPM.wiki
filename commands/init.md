@@ -15,4 +15,4 @@ Why might you want to use this feature:
 
 ### `--test-targets`
 
-By default `init` will generate a `spmfile` without test targets. Passing in `--test-targets` will create target entries for all test targets.
+By default `init` will generate an `spmfile` without test targets. Passing in `--test-targets` will create target entries for all test targets.
