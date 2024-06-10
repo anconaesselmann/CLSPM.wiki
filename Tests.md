@@ -79,7 +79,7 @@
 	##### Outcome:
 	- Project directory
 		<details>
-			<summary>spmfile (JSON) with one target and two dependencies is generated</summary>
+			<summary>spmfile (JSON) with one target and one/two dependencies is generated</summary>
 		
 			{
 			  "dependencies" : [
