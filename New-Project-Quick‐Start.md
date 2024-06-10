@@ -6,7 +6,7 @@ Instead of [manually adding packages through the Xcode GUI](https://developer.ap
 
 In the project root directory call
 
-```
+```bash
 clspm init --csv
 ```
 
@@ -14,9 +14,16 @@ this will create an empty file in which you can add your SPM packages in a comma
 
 The `spmfile` for a project that will use [Google Analytics](https://firebase.google.com/docs/analytics) and [Firebase Crashlytics](https://firebase.google.com/docs/crashlytics) for example would look like this:
 
-```
+```csv
 FirebaseAnalytics, FirebaseCrashlytics
 ```
 
 Note: If you have or expect to have multiple targets with different dependencies or if you would like to install packages for your test targets follow the quick-start guide for [multiple targets](Multi-Target-Quick-Start).
 
+## Install the packages
+
+To add or update packages listed inside the `spmfile` call:
+
+```bash
+clspm install
+```
