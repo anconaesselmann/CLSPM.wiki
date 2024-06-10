@@ -5,113 +5,113 @@
 ### JSON spmfile
 ---
 #### INIT_JSON_T1_D0:
-	##### Description:
-	`init` is run on a new project without any SPM packages.
+##### Description:
+`init` is run on a new project without any SPM packages.
 
-	##### Setup:
-	- ~/.swiftclpm
-	- Project:
-		- Targets: "MyApp", "MyAppTests", "MyAppUITests". 
-		- Package Dependencies: none
-	##### Command: 
-	```
-	init
-	```
-	##### Outcome:
-	- Project directory
-		<details>
-			<summary>spmfile (JSON) with one target and no dependencies is generated</summary>
-		
-			{
-			  "dependencies" : [
+##### Setup:
+- ~/.swiftclpm
+- Project:
+	- Targets: "MyApp", "MyAppTests", "MyAppUITests". 
+	- Package Dependencies: none
+##### Command: 
+```
+init
+```
+##### Outcome:
+- Project directory
+	<details>
+		<summary>spmfile (JSON) with one target and no dependencies is generated</summary>
+	
+		{
+		  "dependencies" : [
 
-			  ],
-			  "targets" : [
-			    {
-			      "dependencies" : [
+		  ],
+		  "targets" : [
+		    {
+		      "dependencies" : [
 
-			      ],
-			      "id" : "9D6FC795-45A9-457C-919F-D8CE20A9DFDA",
-			      "name" : "MyApp"
-			    }
-			  ]
-			}
-		
-		</details>
+		      ],
+		      "id" : "9D6FC795-45A9-457C-919F-D8CE20A9DFDA",
+		      "name" : "MyApp"
+		    }
+		  ]
+		}
+	
+	</details>
 
 ---
 #### INIT_JSON_OPT_T1_R1/R2: 
-	##### Description:
-	`init` is run on a new project without any SPM packages. Two dependencies have been cashed previously.
+##### Description:
+`init` is run on a new project without any SPM packages. Two dependencies have been cashed previously.
 
-	##### Setup:
-	- ~/.swiftclpm
-		<details>
-			<summary>`dependencies` file</summary>
-		
-			{
-			  "dependencies" : [
-			    {
-			      "id" : "AA39C307-0F4C-4482-916E-23D715D7BE8A",
-			      "name" : "LoadableView",
-			      "url" : "https://github.com/anconaesselmann/LoadableView",
-			      "version" : "0.3.9"
-			    },
-			    {
-			      "id" : "8918A5F9-4693-4285-A10B-D702E877E9B4",
-			      "name" : "DebugSwiftUI",
-			      "url" : "https://github.com/anconaesselmann/DebugSwiftUI",
-			      "version" : "0.0.1"
-			    }
-			  ]
-			}
-		
-		</details>
+##### Setup:
+- ~/.swiftclpm
+	<details>
+		<summary>`dependencies` file</summary>
+	
+		{
+		  "dependencies" : [
+		    {
+		      "id" : "AA39C307-0F4C-4482-916E-23D715D7BE8A",
+		      "name" : "LoadableView",
+		      "url" : "https://github.com/anconaesselmann/LoadableView",
+		      "version" : "0.3.9"
+		    },
+		    {
+		      "id" : "8918A5F9-4693-4285-A10B-D702E877E9B4",
+		      "name" : "DebugSwiftUI",
+		      "url" : "https://github.com/anconaesselmann/DebugSwiftUI",
+		      "version" : "0.0.1"
+		    }
+		  ]
+		}
+	
+	</details>
 
-	- Project:
-		- Targets: "MyApp", "MyAppTests", "MyAppUITests". 
-		- Package Dependencies: none
-	##### Command: 
-	```
-	// R1:
-	init -d LoadableView
+- Project:
+	- Targets: "MyApp", "MyAppTests", "MyAppUITests". 
+	- Package Dependencies: none
+##### Command: 
+```
+// R1:
+init -d LoadableView
 
-	// R2:
-	init -d LoadableView, -d MyAppUITests
-	```
-	##### Outcome:
-	- Project directory
-		<details>
-			<summary>spmfile (JSON) with one target and one/two dependencies is generated</summary>
-		
-			{
-			  "dependencies" : [
-			    {
-			      "id" : "8918A5F9-4693-4285-A10B-D702E877E9B4",
-			      "name" : "DebugSwiftUI",
-			      "url" : "https://github.com/anconaesselmann/DebugSwiftUI",
-			      "version" : "0.0.1"
-			    },
-			    {
-			      "id" : "AA39C307-0F4C-4482-916E-23D715D7BE8A",
-			      "name" : "LoadableView",
-			      "url" : "https://github.com/anconaesselmann/LoadableView",
-			      "version" : "0.3.9"
-			    }
-			  ],
-			  "targets" : [
-			    {
-			      "dependencies" : [
-			        "DebugSwiftUI",
-			        "LoadableView"
-			      ],
-			      "id" : "9D6FC795-45A9-457C-919F-D8CE20A9DFDA",
-			      "name" : "MyApp"
-			    }
-			  ]
-			}
-		
-		</details>
+// R2:
+init -d LoadableView, -d MyAppUITests
+```
+##### Outcome:
+- Project directory
+	<details>
+		<summary>spmfile (JSON) with one target and one/two dependencies is generated</summary>
+	
+		{
+		  "dependencies" : [
+		    {
+		      "id" : "8918A5F9-4693-4285-A10B-D702E877E9B4",
+		      "name" : "DebugSwiftUI",
+		      "url" : "https://github.com/anconaesselmann/DebugSwiftUI",
+		      "version" : "0.0.1"
+		    },
+		    {
+		      "id" : "AA39C307-0F4C-4482-916E-23D715D7BE8A",
+		      "name" : "LoadableView",
+		      "url" : "https://github.com/anconaesselmann/LoadableView",
+		      "version" : "0.3.9"
+		    }
+		  ],
+		  "targets" : [
+		    {
+		      "dependencies" : [
+		        "DebugSwiftUI",
+		        "LoadableView"
+		      ],
+		      "id" : "9D6FC795-45A9-457C-919F-D8CE20A9DFDA",
+		      "name" : "MyApp"
+		    }
+		  ]
+		}
+	
+	</details>
 
 ---
 #### INIT_JSONC_T1_D0:
