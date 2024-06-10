@@ -4,7 +4,6 @@ The `init` command generates an [spmfile](spmfile) inside the project directory.
 
 
 ## Options explained
----
 
 ### `--dependency`
 
