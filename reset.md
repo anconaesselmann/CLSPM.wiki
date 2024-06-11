@@ -11,7 +11,8 @@ Deletes the [config](config-File) file. By default the projects config file is d
 
 Example:
 ```
-clspm --config --local --global // deletes both the local and global config files
+// deletes both the local and global config files
+clspm --config --local --global
 ```
 
 <br>
@@ -44,8 +45,19 @@ Deletes [config](config-File), [dependencies](dependencies) and [spmfile](spmfil
 
 Example:
 ```
-clspm --all --local --global // Deletes local and global `config`, `dependencies` and `spmfile` files
+// Deletes local and global `config`, `dependencies` and `spmfile` files
+clspm --all --local --global
 ```
 
 <br>
 
+### `--local`
+
+Scope flags determine what directory scope will be affected. `--local` affects files in the Project's directory
+
+
+<br>
+
+### `--global`
+
+Scope flags determine what directory scope will be affected. `--global` affects files in `~/.swiftclpm`
