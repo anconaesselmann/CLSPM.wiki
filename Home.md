@@ -20,7 +20,7 @@ When toggling between remote and local packages:
 </details>
 
 
-## Quickstart
+## Quick-Start
 
 I have:
 
