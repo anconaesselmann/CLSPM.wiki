@@ -8,3 +8,8 @@
 [[Home]]
 - [Quickstart](Home#Quickstart)
 
+
+[[Commands]]
+- [init](init)
+- [install](install)
+- [add](add)
