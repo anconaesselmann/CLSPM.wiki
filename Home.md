@@ -52,6 +52,15 @@ I have:
 
 - [--dependency](add#--dependency)
 
+### [[reset]]
+
+- [--all](reset#--all)
+- [--config](reset#--config)
+- [--dependencies](reset#--dependencies)
+- [--spmfile](reset#--spmfile)
+- [--local](reset#--local)
+- [--global](reset#--global)
+
 ## Example Workflows
 
 - [Package development](Toggle-Package-Sources)
