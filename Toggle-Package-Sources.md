@@ -1,1 +1,1 @@
-Placeholder
+When [creating or editing Swift packages](https://developer.apple.com/documentation/xcode/creating-a-standalone-swift-package-with-xcode) 
