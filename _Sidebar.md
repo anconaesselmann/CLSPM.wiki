@@ -34,13 +34,24 @@
 
 </details>
 
-
-
 <details><summary><a href="add" class="markdown-heading"><b>add</b></a></summary>
 
 <br>
 
 - [--dependency](add#--dependency)
+
+</details>
+
+<details><summary><a href="reset" class="markdown-heading"><b>reset</b></a></summary>
+
+<br>
+
+- [--all](reset#--all)
+- [--config](reset#--config)
+- [--dependencies](reset#--dependencies)
+- [--spmfile](reset#--spmfile)
+- [--local](reset#--local)
+- [--global](reset#--global)
 
 </details>
 
