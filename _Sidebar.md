@@ -53,7 +53,7 @@
 
 ---
 
-### Documentation
+### [[Documentation]]
 
 - [spmfile](spmfile)
 - [dependencies file](dependencies-File)
