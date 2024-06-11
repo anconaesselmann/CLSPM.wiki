@@ -1,13 +1,13 @@
 # reset
 
-The `reset` command...
+The `reset` command can be used to reset [config](config-File), [dependencies](dependencies) and [spmfile](spmfile) files.
 
 
 ## Options explained
 
 ### `--config`
 
-Deletes the [config](config-File). By default the projects config file is deleted. Pass in `--global` to reset the global config file, pass in `--local --global` to delete both the local and the global config file
+Deletes the [config](config-File) file. By default the projects config file is deleted. Pass in `--global` to reset the global config file, pass in `--local --global` to delete both the local and the global config file
 
 Example:
 ```
