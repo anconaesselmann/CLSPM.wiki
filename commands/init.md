@@ -12,7 +12,7 @@ Once a package has been resolved (providing resolving during `install`, using [d
 Example:
 
 ```
-init -d FirebaseAnalytics FirebaseCrashlytics
+clspm init -d FirebaseAnalytics FirebaseCrashlytics
 ```
 
 will create an `spmfile` with both dependencies if they have been resolved previously.
