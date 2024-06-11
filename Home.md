@@ -52,6 +52,10 @@ I have:
 
 - [--dependency](add#--dependency)
 
+## Example Workflows
+
+- [Package development](Toggle-Package-Sources)
+- [Firebase Crashlytics](Firebase-Crashlytics)
 
 ## Documentation
 
