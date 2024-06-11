@@ -16,9 +16,7 @@
 
 <details>
   <summary>
-
 [test](install)
-
 </summary>
 
   - [init](init)
