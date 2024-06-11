@@ -40,4 +40,6 @@
 
 </details>
 
+### [Example Workflows](Example-Workflows)
 
+- [Add crash reporting using Firebase Crashlytics](Firebase-Crashlytics)
