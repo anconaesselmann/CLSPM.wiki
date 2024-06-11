@@ -45,9 +45,9 @@ The [[init]] command generates an [spmfile](spmfile) inside the project director
 - [--force](init#--force)
 - [--global-dependencies](init#--global-dependencies)
 
-### [[install]]
+### install
 
-The `install` command reads the project's [spmfile](spmfile) and modifies the project's `xcodeproj`.
+The [[install]] command reads the project's [spmfile](spmfile) and modifies the project's `xcodeproj`.
 
 - [--dependency](install#--dependency)
 - [--spm-file](install#--spm-file)
