@@ -1,7 +1,7 @@
 
 ### [[Home]]
 
-### [Quick-Start](Home#Quick-Start)
+### [Quick-Start](Home#quick-start)
 
 - [New Project Quick‐Start](New-Project-Quick‐Start)
 
