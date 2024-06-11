@@ -25,7 +25,9 @@
 
 
 <details><summary><a href="Home#Quickstart"><b>head 2</b></a></summary>
+
 <br>
+
   - [init](init)
   - [install](install)
   - [add](add)
