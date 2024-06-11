@@ -34,9 +34,9 @@ I have:
 
 ## Commands
 
-### [[init]]
+### init
 
-The `init` command generates an [spmfile](spmfile) inside the project directory. [spmfile](spmfile)s determine which packages get added to the project when the [install](install) command is run.
+The [[init]] command generates an [spmfile](spmfile) inside the project directory. [spmfile](spmfile)s determine which packages get added to the project when the [install](install) command is run.
 
 - [--dependency](init#--dependency)
 - [--csv](init#--csv)
@@ -52,13 +52,15 @@ The `install` command reads the project's [spmfile](spmfile) and modifies the pr
 - [--dependency](install#--dependency)
 - [--spm-file](install#--spm-file)
 
-### [[add]]
+### add
+
+The [[add]] command adds new dependencies to the [spmfile](spmfile) and updates the project's `xcodeproj`.
 
 - [--dependency](add#--dependency)
 
-### [[reset]]
+### reset
 
-The `reset` command can be used to reset [config](config-File), [dependencies](dependencies) and [spmfile](spmfile) files.
+The [[reset]] command can be used to reset [config](config-File), [dependencies](dependencies) and [spmfile](spmfile) files.
 
 - [--all](reset#--all)
 - [--config](reset#--config)
