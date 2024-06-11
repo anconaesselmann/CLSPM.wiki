@@ -24,11 +24,11 @@
 </details>
 
 
-<details><summary><a href="Home#Quickstart" class="markdown-heading"><b>head 2</b></a></summary>
+<details><summary><a href="Home#Quickstart" class="markdown-heading"><b>init</b></a></summary>
 
 <br>
 
-  - [init](init)
+  - [--csv](init#--csv)
   - [install](install)
   - [add](add)
 
