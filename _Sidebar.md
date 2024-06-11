@@ -15,7 +15,7 @@
 - [add](add)
 
 <details>
-  <summary><link rel="stylesheet" href="install"></summary>
+  <summary><link rel="stylesheet" href="install">install</link></summary>
 
   - [init](init)
   - [install](install)
