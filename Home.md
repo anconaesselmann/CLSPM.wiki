@@ -42,3 +42,19 @@ I have:
 - [--test-targets](init#--test-targets)
 - [--force](init#--force)
 - [--global-dependencies](init#--global-dependencies)
+
+### [[install]]
+
+- [--dependency](install#--dependency)
+- [--spm-file](install#--spm-file)
+
+### [[add]]
+
+- [--dependency](add#--dependency)
+
+
+### [[Documentation]]
+
+- [spmfile](spmfile)
+- [dependencies file](dependencies-File)
+- [config file](config-File)
