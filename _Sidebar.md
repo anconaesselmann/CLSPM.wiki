@@ -14,14 +14,14 @@
 - [install](install)
 - [add](add)
 
-- <details>
-  <summary>test</summary>
+	<details>
+	  <summary>test</summary>
 
-  - [init](init)
-  - [install](install)
-  - [add](add)
+	  - [init](init)
+	  - [install](install)
+	  - [add](add)
 
-</details>
+	</details>
 
 
 <details><summary><a href="Home#Quickstart" class="markdown-heading"><b>head 2</b></a></summary>
