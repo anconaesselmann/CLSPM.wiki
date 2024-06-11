@@ -24,7 +24,7 @@
 </details>
 
 
-<details><summary><a href="Home#Quickstart"><b>head 2</b></a></summary>
+<details><summary><a href="Home#Quickstart" class="markdown-heading"><b>head 2</b></a></summary>
 
 <br>
 
