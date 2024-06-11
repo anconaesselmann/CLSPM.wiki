@@ -15,11 +15,7 @@
 - [add](add)
 
 <details>
-  <summary>
-
-[test](install)
-
-</summary>
+  <summary><link rel="stylesheet" href="install"></summary>
 
   - [init](init)
   - [install](install)
