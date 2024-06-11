@@ -6,7 +6,7 @@
 
 
 [[Home]]
-  - [[Home#Quickstart]]
+ - [[Home#Quickstart]]
 
 
 = [New Project Quick‐Start](New-Project-Quick‐Start)
