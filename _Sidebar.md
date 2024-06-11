@@ -11,7 +11,7 @@
 
 ---
 
-### [[Commands]]
+### [Commands](Home#commands)
 <details><summary><a href="init" class="markdown-heading"><b>init</b></a></summary>
 
 <br>
@@ -46,14 +46,14 @@
 
 ---
 
-### [Example Workflows](Example-Workflows)
+### [Example Workflows](Home#Home-Example-Workflows)
 
 - [Package development](Toggle-Package-Sources)
 - [Firebase Crashlytics](Firebase-Crashlytics)
 
 ---
 
-### [[Documentation]]
+### [Documentation](Home#documentation)
 
 - [spmfile](spmfile)
 - [dependencies file](dependencies-File)
