@@ -24,12 +24,12 @@
 </details>
 
 
-  <details><summary><a href="Home#Quickstart" class="markdown-heading"><b>head 2</b></a></summary>
+<details><summary><a href="Home#Quickstart" class="markdown-heading"><b>head 2</b></a></summary>
 
-  <br>
+<br>
 
-    - [init](init)
-    - [install](install)
-    - [add](add)
+  - [init](init)
+  - [install](install)
+  - [add](add)
 
-  </details>
+</details>
