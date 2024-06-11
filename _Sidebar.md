@@ -24,12 +24,15 @@
 </details>
 
 
-<details><summary><a href="Home#Quickstart" class="markdown-heading"><b>init</b></a></summary>
+<details><summary><a href="init" class="markdown-heading"><b>init</b></a></summary>
 
 <br>
 
-  - [--csv](init#--csv)
-  - [install](install)
-  - [add](add)
+- [--dependency](init#--dependency)
+- [--csv](init#--csv)
+- [--spm-file](init#--spm-file)
+- [--test-targets](init#--test-targets)
+- [--force](init#--force)
+- [--global-dependencies](init#--global-dependencies)
 
 </details>
