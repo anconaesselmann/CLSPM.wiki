@@ -14,7 +14,7 @@
 - [install](install)
 - [add](add)
 
-<details>
+- <details>
   <summary>test</summary>
 
   - [init](init)
