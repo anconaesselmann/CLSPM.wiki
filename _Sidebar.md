@@ -13,3 +13,11 @@
 - [init](init)
 - [install](install)
 - [add](add)
+
+<details>
+  <summary>test</summary>
+  - [init](init)
+  - [install](install)
+  - [add](add)
+
+</details>
