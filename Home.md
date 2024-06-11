@@ -32,3 +32,13 @@ I have:
 
     View the [new project quickstart](New-Project-Quick‐Start)
 
+## Commands
+
+### [[init]]
+
+- [--dependency](init#--dependency)
+- [--csv](init#--csv)
+- [--spm-file](init#--spm-file)
+- [--test-targets](init#--test-targets)
+- [--force](init#--force)
+- [--global-dependencies](init#--global-dependencies)
