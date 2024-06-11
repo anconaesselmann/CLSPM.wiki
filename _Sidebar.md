@@ -22,15 +22,23 @@
 - [--global-dependencies](init#--global-dependencies)
 
 </details>
-- [install](install)
-- [add](add)
 
-<details>
-  <summary>test</summary>
+<details><summary><a href="install" class="markdown-heading"><b>install</b></a></summary>
 
-  - [init](init)
-  - [install](install)
-  - [add](add)
+<br>
+
+- [--dependency](install#--dependency)
+- [--spm-file](install#--spm-file)
+
+</details>
+
+
+
+<details><summary><a href="add" class="markdown-heading"><b>add</b></a></summary>
+
+<br>
+
+- [--dependency](add#--dependency)
 
 </details>
 
