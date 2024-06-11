@@ -9,7 +9,7 @@
 - [Quickstart](Home#Quickstart)
 
 
-[[Commands]]
+### [[Commands]]
 - [init](init)
 - [install](install)
 - [add](add)
