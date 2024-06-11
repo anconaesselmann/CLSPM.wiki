@@ -24,9 +24,7 @@
 </details>
 
 
-<details><summary><a href="/folder/f2">
-## head 2
-</a></summary>
+<details><summary><a href="/folder/f2"><b>head 2</b></a></summary>
     <details><summary>head 2.1</summary>
         content 1.1
     </details>
