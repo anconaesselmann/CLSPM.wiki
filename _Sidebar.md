@@ -15,7 +15,7 @@
 - [add](add)
 
 <details>
-  <summary><link rel="stylesheet" href="install">install</link></summary>
+  <summary><link rel="stylesheet" href="[install](https://github.com/anconaesselmann/CLSPM/wiki#Quickstart)">install</link></summary>
 
   - [init](init)
   - [install](install)
