@@ -53,7 +53,7 @@ I have:
 - [--dependency](add#--dependency)
 
 
-### [[Documentation]]
+## Documentation
 
 - [spmfile](spmfile)
 - [dependencies file](dependencies-File)
