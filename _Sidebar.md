@@ -67,5 +67,5 @@
 ### [Documentation](Home#documentation)
 
 - [spmfile](spmfile)
-- [dependencies file](dependencies-File)
+- [dependencies file](dependencies)
 - [config file](config-File)
