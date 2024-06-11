@@ -50,3 +50,11 @@
 
 - [Package development](Toggle-Package-Sources)
 - [Firebase Crashlytics](Firebase-Crashlytics)
+
+---
+
+### Documentation
+
+- [spmfile](spmfile)
+- [dependencies file](dependencies-File)
+- [config file](config-File)
