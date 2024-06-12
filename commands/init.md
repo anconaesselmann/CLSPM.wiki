@@ -7,7 +7,7 @@ The `init` command generates an [spmfile](spmfile) inside the project directory.
 
 ### `--dependency`
 
-Once a package has been resolved (providing resolving during `install`, using [dependency-cache](dependency-cache), manually adding to the `dependencies` file) the name of the dependency can be passed into `init`.
+Once a package has been resolved (during `install`, through [dependency-cache](dependency-cache), manually added to `dependencies` file) the name of the dependency can be passed into `init`.
 
 Example:
 
