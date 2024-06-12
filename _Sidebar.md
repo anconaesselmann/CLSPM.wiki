@@ -7,7 +7,7 @@
 
 - [New Project Quick‐Start](New-Project-Quick‐Start)
 
-- [Existing Project Quick-Start](Existing-Project-Quick‐Start)
+- [Existing Project Quick-Start](https://medium.com/@dudeOnRock/workflow-improvements-to-building-modular-ios-macos-apps-using-spm-swift-package-manager-402116a01dfa)
 
 ---
 
