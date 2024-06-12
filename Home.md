@@ -26,7 +26,7 @@ I have:
 
 - an existing project that already utilizes Swift Package Manager: 
 
-     View the [existing project quickstart](Existing-Project-Quick‐Start)
+     View the [existing project quickstart](https://medium.com/@dudeOnRock/workflow-improvements-to-building-modular-ios-macos-apps-using-spm-swift-package-manager-402116a01dfa)
 
 - a new project or a project that has no Swift Package Manager dependencies yet:
 
